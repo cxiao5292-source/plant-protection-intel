@@ -1,7 +1,87 @@
 {
-  "date": "2026-12-08",
-  "updated": "2026-12-08 18:54 CST",
+  "date": "2026-12-09",
+  "updated": "2026-12-09 19:18 CST",
   "items": [
+    {
+      "category": "global",
+      "title": "The Editors | Introduction - Phenomenal World",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVEVtOU1QMWhBNUt6b0hUOUNFLU1oYU1sb1NfeERxU25lSHdYRmdlcTZKNVZHXzhqS2NqeEZnN09DeE9MQUR3X3lsaHJpM1JzNHZJcjVLZXF1YlpwUmxFZkdsdHdwdzBXOEpSaDduUTVqXzF0LU95U3ZCcWl5cE9Scg?oc=5",
+      "summary": "The Editors | Introduction &nbsp;&nbsp; Phenomenal World",
+      "source": "Phenomenal World",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "A Transformer Shortage Threatens the Age of Electricity - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTRja01vXy1sQVUtUWxGczB6RS1wdTZLeWJ4N3JoX3ZyNUR1Zy1vY0hVRWNGQkYtTkYwMk1fWDV4SGcyZHZ6YkV2T3JvSW13MUZEUWNvSjVOS1NCUjRBcUZjWGQ4WTRaLUQ0dlpPX2RSQlVuX0pONXljZFJMcUJyQ2cybExxaEV2eG9yUFRYVEVXeDNqWG5aTGpwNURsN2lwQjFCUw?oc=5",
+      "summary": "A Transformer Shortage Threatens the Age of Electricity &nbsp;&nbsp; Carnegie Endowment for International Peace",
+      "source": "Carnegie Endowment for International Peace",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Chukwumerije Okereke: Africa must choose its own green future - Dialogue Earth",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTN1bWs4bkxBZ08tbkpBYlBQZ0taVDlVdXpRajJXX0ljNndndWFqSnEta1JDbmJveDFuZk9LNl93RG1yQUNjRksyYU5wOEI1SVYxcGd6TlJ6TTRhSXFZZkFwNWdwRHh4ZnNFWjBNRU1XREx5OFQxWVJjeE5Nb0E5MkczWGJORDVMSHFtUUtwU2tMeXBSbEVMMXR3?oc=5",
+      "summary": "Chukwumerije Okereke: Africa must choose its own green future &nbsp;&nbsp; Dialogue Earth",
+      "source": "Dialogue Earth",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "‘Resilience in an Age of Flux’: Kautilya Economic Conclave 2026 begins October 3 - DD News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1luMkZ2Ry1MdDJ4U1JvRjNmdExjU2c1VW5kejZpb0o2SUpUSTA5d3p6QmpOeTE0R3ZHUGcwaXJpUlFrR3hwY3NSaWpPWUsyWjRkTWp5YVJieGxtaENSUnQ0em5oTXAwSno5cDQzVUpNclJTUFNhU2Z5WWM3emRWNXhucGJZZlRNU2JRT3dwNlNxbkZtMzRocEpQeUsxdERjMkZYSTZn?oc=5",
+      "summary": "‘Resilience in an Age of Flux’: Kautilya Economic Conclave 2026 begins October 3 &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "China’s Regional Data Trading Platforms Linked to Higher Agricultural Resilience - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2RMcE1jY0Z5QUZjUGJoLUM2Q2dnVUJBT0tNM1BsSF9rekJxWTIyNFVtSWVhTnlHeld6NXhhaDBpdHE4LXpkMlVvb2x3dWZDU1ozc0phX1dscEt3X09iR2ZOY0lXZWNzRGJkeTJPa09LRUtYS0VBOHFjLTVRbG14ZGVwUW4yNUUyY2R1SC1VWXgwSGNNMjJFSnR4alFuMmFGQzlJeW0tUQ?oc=5",
+      "summary": "China’s Regional Data Trading Platforms Linked to Higher Agricultural Resilience &nbsp;&nbsp; Bioengineer.org",
+      "source": "Bioengineer.org",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Minister Heydon launches Food Vision 2030 Mid-term Review - Gov.ie",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1lqUWRBVE1CWjhTQzBuOUNEb1Z5Q0k4SVBVZDJQay1aZ09zbEpIajJicEh4bW5LLWI0RkxSZXktM0RKcnl1Qy1YLXp6aEtqbnFrZVJWLWNLY2FUN2xZV0VIZkhHbTJqV3hjSmtkdGVUWHZ3T2NLS21ZdVU0OE1tSEVtTGxDeXlVWS13MXpGNEpsTnVqVV92SFg3NXZ6UXFmNHVMck5OMHlVX2xJbFhmV1l3RG9YbjFtODBkVHJ0RGxwMXlrdjlIb2xmZWlPeWpCck1vZlZtVTk?oc=5",
+      "summary": "Minister Heydon launches Food Vision 2030 Mid-term Review &nbsp;&nbsp; Gov.ie",
+      "source": "Gov.ie",
+      "date": "2026-12-09",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "UN Water Conference opens with call to turn commitments into action for billions facing growing global water crisis - Welcome to the United Nations",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVI2amhKZUEwMEVtV1d2bFNwWVdBQURpVHhZQko2MDlMajJEd2NoVWhMc3VFdE9Yb1lrajFYVmI2d09WeTdhaFBoMUp3QmZxLUNIRmdQdkZndWRRYk5jT0tVdkF6ZE1zSkJ0cnA5WGNFa1JnZ21YdDFOckZ0c3d4anBueGduOENvUHJLV3NLWEpnT3cxWGVJSGlOd0tVTG9XTWNrdUtxQ0RvLU5hZjNIMkJSVG5JQjNTbWg4MlVRSTdMUjFuRkpMc0Rld0JZY2NXek9yV0p2N0NpZw?oc=5",
+      "summary": "UN Water Conference opens with call to turn commitments into action for billions facing growing global water crisis &nbsp;&nbsp; Welcome to the United Nations",
+      "source": "Welcome to the United Nations",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Abu Dhabi’s Global Gas Ambitions Undimmed as XRG Looks Again at Santos - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3RNY0I4QlcxUmN3di1ldktFVTNlNzlWdktSZzZMcUZWZVJxaVd2aE04X21nVDNvTkszZk5OVjJrMXBTcTRJc01zOGhXbVJDM0NyQjAwYUl2S01mREVXS3R2a0VzYjF0ak83TmtxWGd4WHoyVmFBSWlPa0VjbjJQWDI4TWs4RjNnM2pvNFpzX19DdVVBZHRvUnJBb2tXY29FazNyUHlVZnBlRjFkMXZhVnN3cUJDYk1RbXZaQ05xdW03QQ?oc=5",
+      "summary": "Abu Dhabi’s Global Gas Ambitions Undimmed as XRG Looks Again at Santos &nbsp;&nbsp; Bloomberg",
+      "source": "Bloomberg",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
     {
       "category": "global",
       "title": "Pretext for protectionism - China Daily",
@@ -44,6 +124,56 @@
     },
     {
       "category": "global",
+      "title": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor - DD News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJ2QVFNZUJVa1Rvb0NlWmhiYmNhNWNRMlVlYUNHSGY0c3UwcWlrYlVpRmR2RFI5dmdEUmprQ1NkUGlYUUpkdUtISTFYLWJPVVdXT1Y4bUt0ck5HN3NueF9QQUxobWhPMG92ZnpfdGVPUVNvYUpPXy04b05OS3B1X3preFlkbVMzWnY3LU4yU3VicmpKOUw2UV93UEZNZ05oOUlGaHQ4UUd2Y2c1cW1PTHlkVlF5WGE0WS13TmJNbw?oc=5",
+      "summary": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Ahmed bin Mohammed opens 46th edition of GITEX GLOBAL 2026 - www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYk5OT000TUdheGxDRFl2d2pMQ2JicnM3eWdnTWZRWm1wVHVPVmdHRUc1YXl6V3BnZnR5Z3hZUnZVNTBWNVRiZFg3ZmNuclZ0QTlxR1liRy1nLW1QSV9ING5qbWN4ZTdvZUtxWk1lWkNLZTRlZUlibDBLYVEzcWFZMUY4MG9hTEItaWRmWlJEbVdOZw?oc=5",
+      "summary": "Ahmed bin Mohammed opens 46th edition of GITEX GLOBAL 2026 &nbsp;&nbsp; www.wam.ae",
+      "source": "www.wam.ae",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "India to host World Circular Economy Forum 2026 in Gandhinagar from September 15 - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVlvSW0xX2xkdUt1SlhQbDg0YU9sRGV1akFnZGIwb1dXbThEbEZVU3ZBbVZEcHNELS1kcmJhN1ctRlpuYTdxZ3BPaVJLYjVVMXVJV0c2MDJkWEE1US1vQTJQaWNSTlFrTEgyMDl5QThYRHBqY0t6LUNPU3FBRkctYTZjWjlGamdyai1vZ0xPdTZNN3VaNWl3RmdoZldLbHlBUERCcnlGS0xtZw?oc=5",
+      "summary": "India to host World Circular Economy Forum 2026 in Gandhinagar from September 15 &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "India, South Korea announce 25 key outcomes, elevate ties to ‘futuristic partnership’ - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3RGeUl2dWZnYVhlTDlVbXd5R3IzUmpwMWpndTRpR19MRlJUOFRpQTlqSWVvQTRyODdFLVZ0OVZQZlVDa3UzUFVCQUc0RGp1V1dQNS1XMW96X3RDOXo4M1RWNzUzYng0ZnlIckozN0VMUkF2ZGR1am4yNlU5SGJ1R1RFb2wtbjc2OHVmaFo4ZmkxUlFMWG94ZXZ5X2NFbXFZbldwd2tWMWtoNk0?oc=5",
+      "summary": "India, South Korea announce 25 key outcomes, elevate ties to ‘futuristic partnership’ &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Oman Advances in Key International Indices, Enters World's Top 40 in Economic Freedom - وكالة الأنباء العمانية (العمانية)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTHpEeHpqSGdBOUNETFZ5Sy13azBRZlVWQzZRdFhITS05TGFOVkxUYUl6WmRoM0U2aG1sbWN6M1IwdlhZZ0c3bXVsWWpoWV9aeS1IM0ZXNzdrdlRRTHdHN0R3?oc=5",
+      "summary": "Oman Advances in Key International Indices, Enters World's Top 40 in Economic Freedom &nbsp;&nbsp; وكالة الأنباء العمانية (العمانية)",
+      "source": "وكالة الأنباء العمانية (العمانية)",
+      "date": "2026-12-08",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
       "title": "CAN exposes community displacement, job losses in Global South renewable energy projects - EnviroNews Nigeria",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenVJbHJJa1BKcjkzUnN1UWtONE1VX0t5enl2cnRSblNmZXYxY2Exc1kyeEhjd2dTVmJEU3ZmYlRVTUNmWXdzNmhuT0tvRjZFQm9HdlN3TXZHSWNuNUNOMFE3azZ6UnRMLURDamVtZ29ibXpSQVhtemRrT0U1dml5Umt3V1oxV1RYTFg5aDhGVjdNbDBRQU13RE4yVENpNVVlX1pLSEhWUlVKSm9PX2RpMWplZmN6dTZHS0VUSW9Dcw?oc=5",
       "summary": "CAN exposes community displacement, job losses in Global South renewable energy projects &nbsp;&nbsp; EnviroNews Nigeria",
@@ -64,141 +194,11 @@
     },
     {
       "category": "global",
-      "title": "Iran War Hastens Green Energy Transition - Global Issues.org",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2ZlRlTkxtRFp4bTVESnV4ZndGcmJOM1pQSEkxVVdFc1d1REs4LWljM2VHb09nZjRqSllkTlF4Y1h5NTYxUmlGWFB1RU5aN3J6c3E2Mmx1RTZmZC1FS1dfdXF0SnXSAWRBVV95cUxQdmZUZU5MbURaeG01REp1eGZ3RnJiTjNaUEhJMVVXRXNXdURLOC1pYzNlR29PZ2Y0akpZZE5ReGNYeTU2MVJpRlhQdUVOWjdyenNxNjJsdUU2ZmQtRUtXX3VxdEp1?oc=5",
-      "summary": "Iran War Hastens Green Energy Transition &nbsp;&nbsp; Global Issues.org",
-      "source": "Global Issues.org",
+      "title": "Saving lives through smarter ‘Super El Nino’ disaster planning - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVZxcktmWGNTd2phbWxEUjZPbEdtVFhiQmJfWFBTOXg3eU4zQ1Z3MTZYdEtDR2kySXgtb1pNRUJNNGttWWpKUW54NmZnVnBmMkZzYTBSWEpZQmVuN3U1dXR4RmYzRUZHN3VFQ19aODdnNFVXQ3JpRjBJbFZucXVIUnZGQ25GLTVRNURPMA?oc=5",
+      "summary": "Saving lives through smarter ‘Super El Nino’ disaster planning &nbsp;&nbsp; The Japan Times",
+      "source": "The Japan Times",
       "date": "2026-12-08",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Climate and wars threaten Italy’s food supplies, the new Food Geopolitical Index reveals - la Repubblica",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORWEyeEtIZU9IMlk4TTJxQzY1RktQMkJTaDQ0NGhvb1FTbzBUaWVTQU5WdndpOV9nOVZwMC1fREJsWmJSSS1FLWZSVEVzSjFqWkFuQVo5RV9uZThYSmJPVEJqZmJWV243RENJbXNSVnRaZl90OUVicjRoc0hTbkVnNF9mNUg1bTY5SFVnQTM1aGRRZzlUTGpCcFhjYlY5SVNraEFHYzk4SHptM1RYTG0xOV9vNU5RYU0yUEFEUklHV09yOE03MTFjOTVJak4?oc=5",
-      "summary": "Climate and wars threaten Italy’s food supplies, the new Food Geopolitical Index reveals &nbsp;&nbsp; la Repubblica",
-      "source": "la Repubblica",
-      "date": "2026-12-08",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "India secured BRICS consensus despite unfavourable geopolitical climate, says Russian envoy - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnkxRXQxalVCR2hRT1otQ3luVno5Nk1MNDF1LU1vdkx6a19wQjNiQm1KWE9lSjBlUjNvcXBuOU85LUpTTjNPZ2hrdHpJOEdBVW9haGxkYTQ2RDVDbUxHekRZS2RSQTFtYTRxUWJOUUlXZWtWN0ZVMnlwNUI2T29xSzR1NzRlNFU0WFJQWUFnSVNzaXZLX1hIVWNiN0dZMUc4MGx0NGNJU2tnMWZJSUs2WkthT01WV1c5dmE1ZW1hSDgwdFBiR1A4dTNaSzU0VUdZYjRGS3pkMVbSAeYBQVVfeXFMTjJFNVVySzZYLUtEM1JIaHVBdXp5YnA5M1dYdEZwRG8yUnBQcS1TTDZqZElPLXRYeDQ2d0xnZUhlMGx5YzNSaFd3c0J4MkxLUEpSZWU2OUV0ak5fYTdteVZ3MGRWaXdDcFVSZmM3Q2VWaHJrSEd5WGlWTlFXc3JEVXZCSXdaVm1SOF9GR0lEUDFFejVDV2NqVmpWbjdsWXk5SnoyVkdmZVU5dFh0dDFnSGhWQXRTdERMRl9QOUtYcFVaS3ZHZU9XTTZPbWc5cUxRT1RmeTF2UHRycVlDMWs5enBINTVXYWc?oc=5",
-      "summary": "India secured BRICS consensus despite unfavourable geopolitical climate, says Russian envoy &nbsp;&nbsp; The New Indian Express",
-      "source": "The New Indian Express",
-      "date": "2026-12-08",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "The palm, the plate and tomorrow - KLSE Screener",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2hYZ1BZeXhySndzdnM4SWZuZ3piblF5M0tfdjJHWXFVX3NrT19tRG8zLWJPczl4Z2kzOUw5VFVET1JvNDlCSnB2bXNyMV9PNUJEVFgzVzVFblhrbktPWWNDbEpqZTBOemR0YnJBdHM2NnpFMHNqajJpSTV6Ym9GS2kzaTRTRkRq?oc=5",
-      "summary": "The palm, the plate and tomorrow &nbsp;&nbsp; KLSE Screener",
-      "source": "KLSE Screener",
-      "date": "2026-12-08",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Why domestic disconnects threaten global climate action - European Consortium for Political Research",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONlhpa1F2SWkyVmNCa2NWYllRTE9vQUNwSGJpSEx5WkxpQ1RZUThrMHBKa204VjhzblVMOWx4bUFVRlhYaG9YLTFJczNjZC1mM2dfSThQT05HaFRvWjhrb3Q5VVlJUGNHZy00emRBQUtFWUoxVVJmcFRUZTVienRudFFLZDRid2s?oc=5",
-      "summary": "Why domestic disconnects threaten global climate action &nbsp;&nbsp; European Consortium for Political Research",
-      "source": "European Consortium for Political Research",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Greg Hoffman: Environment has more issues than data centers - WisPolitics",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3RpbEZVRFFOM0hrMTMxck1LNmdkbVZOa0RJOXJRT01IenN3eVUtNmlJMGJGLWdVYWhuTzZKdzM0VGZyNWRybGNoby1vMWVvS0JVU2RVVG5sdFk4QjIwcnBpMU5qVWdCczRSdmhmbEdPOU1wUndPdG5HWDZqLUV0WUZPUGJUUDB3SGZzNXRFaS1nLUprS1Nz?oc=5",
-      "summary": "Greg Hoffman: Environment has more issues than data centers &nbsp;&nbsp; WisPolitics",
-      "source": "WisPolitics",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Strongest El Niño on record could cost global economy $7 trillion, economists say - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDhmaTJUWFZpZGRJaUVsay1zTmltZjk1MF9xelFESGpIa2ppeWNaZVRjM0swVWgwM2h6X00wTElXcnZCWmRjTWZRSUtSMjZaamI2RU5tbS1GMlNMQ3otWTg5eVJhal8wbllsbFdPdWVNRzJXWVdVbXAwWXVzQnhSMnFucUNfRGYxNGZ3cFVjRXbSAZABQVVfeXFMUFg4ZmkyVFhWaWRkSWlFbGstc05pbWY5NTBfcXpRREhqSGtqaXljWmVUYzNLMFVoMDNoel9NMExJV3J2QlpkY01mUUlLUjI2WmpiNkVObW0tRjJTTEN6LVk4OXlSYWpfMG5ZbGxXT3VlTUcyV1lXVW1wMFl1c0J4UjJxbnFDX0RmMTRmd3BVY0V2?oc=5",
-      "summary": "Strongest El Niño on record could cost global economy $7 trillion, economists say &nbsp;&nbsp; The Hill",
-      "source": "The Hill",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Sufferings of Bangladesh in Global Politics of Climate Change - Global Issues.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IcmNrU1hlYjVKcWxtZUFVN3I5MWgzVzB6M2VreUtPQ3BrN1QzeFZESlBtT2o2bTRxWElNTUNKcFJVcTFId3I1T1VXVThYVWVYYmFVNkdkU0czVFdsMkdB0gFkQVVfeXFMTmdDaHlPRTNWanJuNHgyNXlfSEFiQ3BwTHFPY3ZMTmp6c203aGd2R2FKcFNfSkVYc0MtZ0RjalBQaXlRNmZaX0g3MUtOcDlZTVEzR25zcHVwa2N6SEx5YkRCNGgtYw?oc=5",
-      "summary": "Sufferings of Bangladesh in Global Politics of Climate Change &nbsp;&nbsp; Global Issues.org",
-      "source": "Global Issues.org",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "El Niño’s Global Economic Toll Is Taking Shape in Rural India - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2tJV3ZDWEVpZXZwMXBFTkQtZDZYeDJPWFRpWFpsNUhjb2d3VVVvUFpaa3pGUHVVaXpzUzdsTGVPUkhzZEpqS0FBWlBJdXZPV2dfZXh0SEhfVW5UdkVhbG0xWFI1VWtQNzN1QWZPaE5mSHB5RHd5LUNFSWY3Yk5teEg0dzVIbXJDazBicWNCUDluTWczRGFVMnBBZXlHMExlUHkyZlV6aW01UVJwbzF6MXFHZWNJa181SGczdENpa0dDTkp4Tnc?oc=5",
-      "summary": "El Niño’s Global Economic Toll Is Taking Shape in Rural India &nbsp;&nbsp; Bloomberg.com",
-      "source": "Bloomberg.com",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGl2WVVITkktTjRIX01lVnlxcVd6QmRPcUdXZmU1aFR2OHl0YXR3d09nbGtKS2dQQUhISHdhR3Vkdl9jaGVfRldHTmN5NWdDU2dyWWhsWmpKcjVha1paN2oxN0t2NnRLLU1CQW43QmRDVHl6a05xMzZZcHl1YlVqMEgyNklqb3Z0LV9EN3RROVBfN1BsUjRfN1dTRGpOM2RmWXQ3bFNkeS12UzRIOGhiV0hYOA?oc=5",
-      "summary": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink &nbsp;&nbsp; Bloomberg.com",
-      "source": "Bloomberg.com",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
-      "summary": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Who controls the AI economy? GITEX GLOBAL 2026 confronts the next technology frontier - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOallfWnVFQ3BFVjlMeDRrWnNxYUZTRi1FMmwtUUJaeXBzRzZhb1R6QTk1V2pFdXA1eVNwclJzYURMZ2xEdGRSWVctNEJTSm50WDF4aFBXNDA3T0RKMzZMcEd6aWdqZzdDLXByd1ZBcUZfamMwVVcxWEJpM1RVbHFqbm9xdHhWU3JKdWZEQVlqdkVOMzl2MXJ5WlRPU0QtNkd5YlZMMkNGbHJ6eF91a1FybU1sY3ZNTnJ1d216WlNGUE8?oc=5",
-      "summary": "Who controls the AI economy? GITEX GLOBAL 2026 confronts the next technology frontier &nbsp;&nbsp; Gulf Business",
-      "source": "Gulf Business",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "From Silk Road to digital economy: new opportunities for Iran–Korea cooperation - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXB0UGxtdzNCd1pFcUFKbVhCNjRSOVRuRU8wbDlvWU1PU0dVaW9vdXdoemhzUEJxZlBfTHNUWlYzeW0tdElRcWlNWHpVNTB4aGFyVjNBbHhWU1ZRY05DMTBLZ1VrdVY5TlVyYTJCME9BTHRsNXczR2xMS0dVRlZIbElBbUs2cUhyUmU0bXRNblQ3VFNyMmtjTjVTaV9TRTM3TWF0QVhYbllDQ1dWRVlGd1Z2ZU9POVRuNnE1Y2FSaDF6UEMwa0HSAcYBQVVfeXFMT0lwdFBsbXczQndaRXFBSm1YQjY0UjlUbkVPMGw5b1lNT1NHVWlvb3V3aHpoc1BCcWZQX0xzVFpWM3ltLXRJUXFpTVh6VTUweGhhclYzQWx4VlNWUWNOQzEwS2dVa3VWOU5VcmEyQjBPQUx0bDV3M0dsTEtHVUZWSGxJQW1LNnFIclJlNG10TW5UN1RTcjJrY041U2lfU0UzN01hdEFYWG5ZQ0NXVkVZRndWdmVPTzlUbjZxNWNhUmgxelBDMGtB?oc=5",
-      "summary": "From Silk Road to digital economy: new opportunities for Iran–Korea cooperation &nbsp;&nbsp; The Korea Times",
-      "source": "The Korea Times",
-      "date": "2026-12-07",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "COP31: Global deadlock, Bangladesh’s growing climate diplomacy and the road ahead - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUElDOTVpR1V5Y0h1bjhjTWVLUHNwVllBQlN1Z0hYUmJGSmJnM2hIMkJxa0NkajFweHo3VUxvZF81VExpeUU0OHB2NGNfME1QNkZLdUFTeGxuSTlMRUp4SXo1Q3E3Zlp6OVVIQTBJeEN4Vnl2ZVdwelFRcGdtLXZUMVRpOUFteDF6RWFzTnVvU3JwOWhzdmZDX0dDUVpQaGMwR0pCUlNUaEprdzV4ZWdNYXVoWUdkUQ?oc=5",
-      "summary": "COP31: Global deadlock, Bangladesh’s growing climate diplomacy and the road ahead &nbsp;&nbsp; The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-07",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
     },
@@ -284,12 +284,12 @@
     },
     {
       "category": "visa",
-      "title": "Immigration measures and support for Ukrainians and their families - Canada.ca",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1VSM3Q0UHc0bHpSZU9hQzFxeTRMYklSNERwX1YwaW1XN3J2Slo1X2EyeTk4Nlp4UUFjbTd4MGpZQV9aNHR0Q0xvRTM2YmVsd0J4Nmg4WXVQRVkxNXN6dnFSOGk5bFpPNWFEMllrNmtNM0tqcVRJaDNOdFlMREprTEVSNy1UYklKV05WUFVoS3RGdmJWVnFTNFhpMGNWeXlLNUdQRnoxVmY?oc=5",
-      "summary": "Immigration measures and support for Ukrainians and their families &nbsp;&nbsp; Canada.ca",
-      "source": "Canada.ca",
+      "title": "About the EB-5 Visa Classification - USCIS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTkpWN0tlbmZXZG5EMjZKang2Wk9ZQTkzaVFuQ1BNbVBFX1IzaklMaUtDcGt0MHNkOXZoWWFONnhwOS1OaTBYNE5aN0dDTFB3UGVMcmtQV0dKS3d6SXlsTzhIUVBSdzJxSDVnaXNLQmJOVG5McjdNMmE3WjAwaktfT2dYZTlsU2NnYnFQNGpIdzF3N052NWlBSmVjWEdnVzVCdFg0OHlUa0tLN1lxUGhqSl80YXlWeGFqTlBZMi02Z3FpRnFSV2tmenh4SWRlSUs5amhoWXM4U2lQU0xDTE9rd21SOHJNNDY1SEE?oc=5",
+      "summary": "About the EB-5 Visa Classification &nbsp;&nbsp; USCIS (.gov)",
+      "source": "USCIS (.gov)",
       "date": "2026-11-30",
-      "source_level": "媒体/聚合线索，需核实",
+      "source_level": "机构来源",
       "verification": "待打开原文核实"
     },
     {
@@ -304,20 +304,10 @@
     },
     {
       "category": "visa",
-      "title": "Immigration and citizenship Website - Department of Home Affairs Website",
+      "title": "Visa processing times - Department of Home Affairs Website",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92b0xJR3NfTnpvbWk1NGNuVDEzMUlZWEJHZWUtZXoyVmlfeVNTS1BYVDNLcVBLYV9SWjdkVjh1b0htVkxWVzNOd1UxT1puWDd6MGhBMFZpb2dORloxRGpKOEtUeWZ5Z09wTEoydUxKTVVNc0FQLWtKOTN6NDJiMzA?oc=5",
-      "summary": "Immigration and citizenship Website &nbsp;&nbsp; Department of Home Affairs Website",
+      "summary": "Visa processing times &nbsp;&nbsp; Department of Home Affairs Website",
       "source": "Department of Home Affairs Website",
-      "date": "2026-11-27",
-      "source_level": "机构来源",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "visa",
-      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 - USCIS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQekNJd1lWcDV5VTRsY0xqcVNMNjJFRVpHUk9QbjYtdmtoTEM0bWwyUXFHS1liTFFlVzhON2pBTjhOVk9USnFTTmE0akJRczBtaVpfenpWTDlMOURYUnRwOHJXZTc2M09nZVdwRVhMY0VCSFF4NXljbHN1N0tNTy1OazZUYmJkOWh3QUNSMlp2RndDTF9MSjhxaVBrWnduSTJjTmxXemlxSGw2bFhTcmJ2QkdWUkhaVm9EdWtVOWVIR1hBMzRNb3V4Y2NLc2kwTFNxWXZyVGNHSUxwV0VfOHdEMVFtckRZRGRYajdnV0FIdE9LMlVKZmNiZVVqNkhZWXR1QVRXYU91REI1c1N4WUN2NXFGUnFWbzJiaEY1MUVzcnd0Znc?oc=5",
-      "summary": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 &nbsp;&nbsp; USCIS (.gov)",
-      "source": "USCIS (.gov)",
       "date": "2026-11-27",
       "source_level": "机构来源",
       "verification": "待打开原文核实"
@@ -353,12 +343,22 @@
       "verification": "待打开原文核实"
     },
     {
-      "category": "plant",
-      "title": "Common clay shows promise for reducing soybean pests and insecticide costs - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJUDAzZV83MFZnQ3UxQUZFOHl3TmZfNTVUdXdMMnRWWVN0dk8zUDhhbDZMX1JYaFViOVJIUnVtWlg4M2gtbmh4MTh6Vk9UTnNydC1OdmpkMFF6WTAzMXhIMFIxcUstem00Ujl2S1ZQM0pRcWlEeWFBbUZVR2M?oc=5",
-      "summary": "Common clay shows promise for reducing soybean pests and insecticide costs &nbsp;&nbsp; Phys.org",
-      "source": "Phys.org",
+      "category": "visa",
+      "title": "Immigration and citizenship Website - Department of Home Affairs Website",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzFtUWNwa1N3dGl0MFMtVzUyYzJ1ZktodFBGb212RWdYY1VJak00SjlaWkZsRWxRcERnM082RWxkSWJ0cGJobllEMUsyX1c5SDROYVgtWFUtQUZYX2JDalMweEhhTDFoZFVXdUx3UVlsU1VmOWlnMnlBaWFkTnlpcVVzQQ?oc=5",
+      "summary": "Immigration and citizenship Website &nbsp;&nbsp; Department of Home Affairs Website",
+      "source": "Department of Home Affairs Website",
       "date": "2026-11-18",
+      "source_level": "机构来源",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "plant",
+      "title": "Common clay shows promise for reducing soybean pests, insecticide costs - EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52QTRsSmc4Y1NLWGFJX0VlcGUwTzhFcTluRm9oZzIxVkVZY3ZIV3pCMkc1YlVYSXkzenlHTktNVVc3UDlRaTNPYUFMbE1sUm8xT2xxVnh4TVN5NTQ2?oc=5",
+      "summary": "Common clay shows promise for reducing soybean pests, insecticide costs &nbsp;&nbsp; EurekAlert!",
+      "source": "EurekAlert!",
+      "date": "2026-11-17",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
     },
@@ -397,16 +397,6 @@
       "title": "Eggplant Pests: What Attacks the Plant and How to Stop It - Farmonaut",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRk9JNl9CM1BRLURGbGNFZlk4SHJyR1F4MlZNQkc1dVc1b3FuYy1zRng1MlZibDFHNkttdlY5U1dlaG82Ujhtb25hbG9QZlZVX0wzR2dIYkdaeExzbjlscV9Za2hsMjJlcW9OeTRiUWJ2NHRxRXB2Y1gtb0wzSzdGLXZzTkJxUVlP?oc=5",
       "summary": "Eggplant Pests: What Attacks the Plant and How to Stop It &nbsp;&nbsp; Farmonaut",
-      "source": "Farmonaut",
-      "date": "2026-11-12",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "plant",
-      "title": "5 Harmful Insects on Farms and the Diseases They Spread - Farmonaut",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUR2aG05ekJTSEJjLTlhbmVmVEZFcWZvOU5JN21aZFBaUEFDWlJVbEZ6U0V4d2RseTlndXY3M2RlVW5zWE8ta0JJdUs4elZOMDVuQ1JtLUlwX0ZySG4xOG9nVUNfdWhSMkRiTHFOeHhfQ2c1MzFjS0JuZkxGU0hiOTZB?oc=5",
-      "summary": "5 Harmful Insects on Farms and the Diseases They Spread &nbsp;&nbsp; Farmonaut",
       "source": "Farmonaut",
       "date": "2026-11-12",
       "source_level": "媒体/聚合线索，需核实",
@@ -463,6 +453,16 @@
       "verification": "待打开原文核实"
     },
     {
+      "category": "visa",
+      "title": "Skilled Regional (Provisional) visa (subclass 489) Invited pathway - Department of Home Affairs Website",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2NkR3pvZXJsOTZENVpVVVVramFWRXRZVUJTc25HbGw2X1UxSTBfdktSQ0htRk1TVzVNVGZIUS00ZmVJZlZPcm1HbTJKekdkOTZta0JjNjdRX2J2TWhzVDFDb2tTSDc3TUxsWXlQVnBDYWZKdEViSHhSUVRBUTB3ajlIY0tvMGxKT3RJdnZ3NU1TdHRjWHF4WVpVY2ZGbEx5ZGlyWmF3WFh2akE5Z1NDcjVKM1k?oc=5",
+      "summary": "Skilled Regional (Provisional) visa (subclass 489) Invited pathway &nbsp;&nbsp; Department of Home Affairs Website",
+      "source": "Department of Home Affairs Website",
+      "date": "2026-11-10",
+      "source_level": "机构来源",
+      "verification": "待打开原文核实"
+    },
+    {
       "category": "plant",
       "title": "Register for the 2026 Integrated Crop Management Conference - Iowa State University",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSENfc1J5QU1mYXpvZDJxcUt4LUZrUHJQOW9jQmI3bHcxd1ktS09yelE0VDBWSzdCRzVMVEN3Z2FjRk1zRm92dC1UeHhDQkdHWjZzcnAtYVZPV0E5Mm1lYy1XM2d4WnNwVGxCWkRwMXU5cTBFN0ZHOTFOVENpTjZvZnkzSnNxUFFtNFFRakU2dlQ1WEk0RnZSdERHUmxGeExVYWd2UVpoSQ?oc=5",
@@ -474,29 +474,9 @@
     },
     {
       "category": "visa",
-      "title": "Rural Community Immigration Pilot - Canada.ca",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1UycEtsbEludFhyNzZQY3pFSnZCSGVjRUdObjkxODdZYW5MMWJzU0FFdXVyMFdNZHIxVnJtUVVDVEtkRjVQUk9WUnFReWQ5YU12R1h0NnE2cUx0NzRkakNHbVREQWUtNkI5c3NqOWI1TFNGTkZwNzVNNjBua3NrMWVnQTdGc1FhQVkzeDdWY1V1NzdEQzJkaU9WM3QxcHo1dmtBMHdkZnhwYVc4blk0dWdCZUw5dzBvdTBpTXdTUlFtTmFn?oc=5",
-      "summary": "Rural Community Immigration Pilot &nbsp;&nbsp; Canada.ca",
-      "source": "Canada.ca",
-      "date": "2026-11-09",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "visa",
       "title": "Rural Community Immigration Pilots: Who can apply - Canada.ca",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX3phRE1BVlBsMkJHQ3hKRFQ1YkwxejRPdTVCZEpaZkxCdzZ1WS1GOExKdFBDdnROMTJJOExoVERlZDduUVV0LWRMWTB2TmhHUTUtMkFGZFpsMDA1cTI5a0g1MkY2QmxMZTVXQV90d3hJcWItYWlYdTduMmxBMi1VQVktbkluSG5td3pmODBocGdDNWEyb1RfaHNaQ2p0Nmttc2cxVVBZenp6dDh4bzFvSS1NOXF3QWN3VkZ5dnpTSEtseFFsSURaeF9aQXpWSUdTSUtCaQ?oc=5",
       "summary": "Rural Community Immigration Pilots: Who can apply &nbsp;&nbsp; Canada.ca",
-      "source": "Canada.ca",
-      "date": "2026-11-09",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "visa",
-      "title": "Rural Community Immigration Program: Optional: Work permit - Canada.ca",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbldmMUZBenc4aEY2OGRDekhLQW01VDgzbVd6MzVManN3ODdjZEg4YmZ6ekdTZV9pWXJFbVF0bXJtQnFGUjkyeDJmblRvMzlnMm1CcGROYUFlcjJJaVBidDJOUUkxSnlxeElIUV9rV1RvMDM5NmUydDVQbzZvSFlRMk12Z3lCQkFQQ3RYbVMxdTRVMC1GTEVLZy01SmpmRGJxY2pPTXlveHV4THZuekV4RGdFYjlmNktlU1Rjemo5bFR0TEUwNWVKQzN4Q3l1dkgxMXFqY0pNdFFsd0xDN2N3?oc=5",
-      "summary": "Rural Community Immigration Program: Optional: Work permit &nbsp;&nbsp; Canada.ca",
       "source": "Canada.ca",
       "date": "2026-11-09",
       "source_level": "媒体/聚合线索，需核实",
@@ -601,11 +581,21 @@
       "date": "2026-11-02",
       "source_level": "机构来源",
       "verification": "待打开原文核实"
+    },
+    {
+      "category": "visa",
+      "title": "Employer Nomination Scheme (subclass 186) visa - Department of Home Affairs Website",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUZ6X29MWGVGbjRQME9Ra0R1dU9YeFd5NHQxblFUbC16TVdXYnFvcFRUMVVZTmFIMUpjVkNDMTBFWXBnZGUxTWFTeF9KWS1xdmpEeXFxajk5QVFYQWpwY0h3bFJLUUpTRWg0N1Bxal8wRjVDcHMxQVJiUEgtSzU2UkVHLWc4SktXWi04MWhuX3V3R290aE5fUTNScG0?oc=5",
+      "summary": "Employer Nomination Scheme (subclass 186) visa &nbsp;&nbsp; Department of Home Affairs Website",
+      "source": "Department of Home Affairs Website",
+      "date": "2026-11-02",
+      "source_level": "机构来源",
+      "verification": "待打开原文核实"
     }
   ],
   "counts": {
     "global": 20,
-    "plant": 20,
+    "plant": 19,
     "visa": 20,
     "jobs": 0
   },
