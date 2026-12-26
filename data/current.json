@@ -1,13 +1,63 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25 13:57 CST",
+  "date": "2026-12-26",
+  "updated": "2026-12-26 13:51 CST",
   "items": [
+    {
+      "category": "global",
+      "title": "The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGxwOGkwdS10THpTeUNpbEVmUHY1NmEyXzdMcTBLUXlQdnExZHpIb281bGdaQ0N4RVZYN0xyUmRlWGYzN0RxRDVxeXJIc01GYkpoR191VVhKUmF4MWxWYXBXby01WjNrMzREaUFoRW1OSTQ3b1dkWXV4MEJZME8zVTR4UjdyR3Z4dGZpRWczNHhqN2xBWUU2V1ptcmQyYndQUUdjdHR0ajdWTC1JWkE0NmdEcjN5WGRKV2pPNjY1eEJ1QktLLUdUT093UDhuVmd2ZEHSAdcBQVVfeXFMTkFQSU15NzBocHNUUFpkdGdoeFJTczlYQ2ZmSUNyMWN6czZ5M2pOc1RIVWx4WUR5cFVjLWgzVFpQZ3VjUTRNcE13RVB2eWFiWEhwNjRySFVvNEtoMkdvaVpZenR5cWRTSkpFY2tjajR4QTFjR1BWb3RzRUJxSnhOTGduQXpmMk9fcnFhNy1pNWtvMXVRVmVoYzBtS0t6VlNtVVFHYXNHWUcxQzZ5d1NoMEdlWDNZenVKNFQ4QXRWb0JYWDNCSFlYMGRiOGhRRl9wd2NFNV9tbDg?oc=5",
+      "summary": "The good climate news of 2026: Emissions dip, clean energy gains momentum &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "date": "2026-12-26",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
     {
       "category": "jobs",
       "title": "Tuition-Free MSc in Crop Protection in Germany 2027/2028: Apply to the University of Göttingen - Global South Opportunities",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKR1FibjY0TXRRdWlLcUtmSHlHdVB6NWVpTHZKQUgwWkJ4SUZMcWZzV2xBaUxSUkVhZmEyZWdyR3A3NU1rT0lxSzhWbmhER1BXT3lZTTZLd0ZRYXE3cU9HSEZQX2R0dzdxM0E?oc=5",
       "summary": "Tuition-Free MSc in Crop Protection in Germany 2027/2028: Apply to the University of Göttingen &nbsp;&nbsp; Global South Opportunities",
       "source": "Global South Opportunities",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "MIT at COP31: Progress beyond the negotiating table - MIT Climate Portal",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90Yk1hTjNJSkxuRno0WkRLSkdiUnQtNURkTTVCVHNNaTl4aFJxWHlXNHhpdzJQQ3dQUWJiZl9TT0NsY25wTnRnUTUyeXZwMENhYUE3cnBPdkdnbjE1SEVQYU4xWDZZdWJZdTZtWHpsS3lqQ2g4RDZrTUxrNk1fQQ?oc=5",
+      "summary": "MIT at COP31: Progress beyond the negotiating table &nbsp;&nbsp; MIT Climate Portal",
+      "source": "MIT Climate Portal",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "What Went Right for the Climate in 2026 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlZjMm1VWkNmbHRhbUxTaFUwaTc5SW1XajJRTW9FN3Qwdy1Ib0l6cmxvc3dnb2xSdklhcXduWG1uaUVPeUV1emVvZHhsTnh1R1dMR0cwYmItVGZGOU9iVjFMVHRFMXJpUktjenBhd1kydGZWN0xJUW9DYXpHdHVmNlJ0RmdVekEyMk5XcER0ZVFNLUVNX1ktME9KSjFlMEpVRW1QYkZ4bnV6ZThlNU5rMDlSVng?oc=5",
+      "summary": "What Went Right for the Climate in 2026 &nbsp;&nbsp; Bloomberg.com",
+      "source": "Bloomberg.com",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "El Nino could cost global economy $17.6T over 6 years - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXy1HQkROZWwwb29XOXJpQ2Z0TUNsVmlGTWRqdVE5RTRST3YwaFdaYXZMdEwyS3FIMERDbWdfbktFT0x3dkdfNm9fWnZkRDlmU1FwYWpKc0ZFbDBIRUxuSFFiUHBBb2FNOTlycW9aOHBPS2VnTjVXZElRclh2a1F3NG5ka0dMV3p3d0ZRanB4QWgzUFNJaWpYcHdCa0ZTQzF6UmYwdmhyQ2JyYXUwQWc?oc=5",
+      "summary": "El Nino could cost global economy $17.6T over 6 years &nbsp;&nbsp; Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "China warns of global economic chaos over US chip law - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+      "summary": "China warns of global economic chaos over US chip law &nbsp;&nbsp; BBC",
+      "source": "BBC",
       "date": "2026-12-25",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
@@ -24,9 +74,59 @@
     },
     {
       "category": "global",
+      "title": "Maximo Q. Mejia, Jr., President of the World Maritime University (WMU), visited our Etchujima Campus and delivered a special lecture. | News | Tokyo University of Marine Science and Technology - 国立大学法人 東京海洋大学",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSXc3RDRRMUVGYWNla2o4OEdmQUFYdXgySGRDcHlac1paZXFvRVB4VkhxeHRSNkp4QU1YVDlZN2FhRXJpY2V2VGIzamVhakZiU3Jpb1BqRGhaY1RXZ3VDZjV5bHNHeTRuUkdtT1lDdjA2V05LS21SaUpjXy0tN1BsMjFRU0VMUQ?oc=5",
+      "summary": "Maximo Q. Mejia, Jr., President of the World Maritime University (WMU), visited our Etchujima Campus and delivered a special lecture. | News | Tokyo University of Marine Science and Technology &nbsp;&nbsp; 国立大学法人 東京海洋大学",
+      "source": "国立大学法人 東京海洋大学",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "BRICS: Shaping an Inclusive Global Order - DD News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kV1B0SmJKeExfTXRLeHZKYk1yMU0yYkFyVUtZaHh2MHE2dXM2Zm9hTmw1cFZLeDNCcUZINXhhQVd3ZU1XRXRYZDhrRzJGSG0tbEhjT1ZOcHFWOVdRa3p5ZGM4U2JQb0NKLUR6NGVEdGo5ZGc?oc=5",
+      "summary": "BRICS: Shaping an Inclusive Global Order &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
       "title": "‘Resilience in an Age of Flux’: Kautilya Economic Conclave 2026 begins October 3 - DD News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1luMkZ2Ry1MdDJ4U1JvRjNmdExjU2c1VW5kejZpb0o2SUpUSTA5d3p6QmpOeTE0R3ZHUGcwaXJpUlFrR3hwY3NSaWpPWUsyWjRkTWp5YVJieGxtaENSUnQ0em5oTXAwSno5cDQzVUpNclJTUFNhU2Z5WWM3emRWNXhucGJZZlRNU2JRT3dwNlNxbkZtMzRocEpQeUsxdERjMkZYSTZn?oc=5",
       "summary": "‘Resilience in an Age of Flux’: Kautilya Economic Conclave 2026 begins October 3 &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor - DD News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFJ2QVFNZUJVa1Rvb0NlWmhiYmNhNWNRMlVlYUNHSGY0c3UwcWlrYlVpRmR2RFI5dmdEUmprQ1NkUGlYUUpkdUtISTFYLWJPVVdXT1Y4bUt0ck5HN3NueF9QQUxobWhPMG92ZnpfdGVPUVNvYUpPXy04b05OS3B1X3preFlkbVMzWnY3LU4yU3VicmpKOUw2UV93UEZNZ05oOUlGaHQ4UUd2Y2c1cW1PTHlkVlF5WGE0WS13TmJNbw?oc=5",
+      "summary": "Global growth to be marginally higher in 2026 supported by tech-related investments: RBI Governor &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "India to host World Circular Economy Forum 2026 in Gandhinagar from September 15 - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVlvSW0xX2xkdUt1SlhQbDg0YU9sRGV1akFnZGIwb1dXbThEbEZVU3ZBbVZEcHNELS1kcmJhN1ctRlpuYTdxZ3BPaVJLYjVVMXVJV0c2MDJkWEE1US1vQTJQaWNSTlFrTEgyMDl5QThYRHBqY0t6LUNPU3FBRkctYTZjWjlGamdyai1vZ0xPdTZNN3VaNWl3RmdoZldLbHlBUERCcnlGS0xtZw?oc=5",
+      "summary": "India to host World Circular Economy Forum 2026 in Gandhinagar from September 15 &nbsp;&nbsp; DD News",
+      "source": "DD News",
+      "date": "2026-12-25",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "global",
+      "title": "India, France elevate ties to ‘Special Global Strategic Partnership’; sign key pacts on defence, critical minerals and innovation | DD News - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWxPX0JURDUtZ3hDUFZqRnJRNEVnbEphY2E5WW9GSTBDbHRYQzdVUlVhTWZrVmZwYXRvVFp2WkRyNzNERW40ekMwc2FZODhGaWNIN2xpcUZ3Y0VGLWJwZXpZTkVwa1lrNlUtT2s4NlZQOWRldE9mM0VIQkZYNV9FYnlFdXAtbzlHN241eXR3WmZFZW1ZRWsxQmdxamF6NU44cG9pWElDSGEzSmZlckY3SFphdlJqT1pYMmt2dXdUZWNGYnNUVC03QnFJNkVjYlpUUjBCMmJuaDdXcGdIRWFfMXFIbWk?oc=5",
+      "summary": "India, France elevate ties to ‘Special Global Strategic Partnership’; sign key pacts on defence, critical minerals and innovation | DD News &nbsp;&nbsp; DD News",
       "source": "DD News",
       "date": "2026-12-25",
       "source_level": "媒体/聚合线索，需核实",
@@ -49,26 +149,6 @@
       "summary": "Pakistan–Oman Partnership: Shehbaz Sharif’s Muscat Visit and the Emerging Geopolitics of the Gulf &nbsp;&nbsp; The Daily Scrum News",
       "source": "The Daily Scrum News",
       "date": "2026-12-25",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Matthias Schmelzer | Planning In, Through, and Against the Disaster - Phenomenal World",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2s1ZS13MUxSLVUtVG1zWGlRclgzRXRXM3VMUThLQXY0RUZHZzhvOHU2eWc4RVNBMnRrcTRXVXFvOF9lZmJiY19oUEwyOVlETm1fcUhxYUp3eVdxQmQwUXpmUXVMSUpQQ2JjOUF3a0FscFZTUmxlRGtaSVpIUE8wcVBPVGJ5S1NkT1E?oc=5",
-      "summary": "Matthias Schmelzer | Planning In, Through, and Against the Disaster &nbsp;&nbsp; Phenomenal World",
-      "source": "Phenomenal World",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "The Atlantic Council’s greatest hits of 2026 - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXdUUlRub2w2ZDBZNm92ekVSb3ZlNUZkY2hLQTFLaDdpdDdmRmFDUjJyay04V1pHWkliV1FrR1V0RnVxUjFpSVlGeVJtdTBMeU50SjBXMVJVUzFtYXVfbl9EeTJpUURwajRKTU85M2tRN2Z0UW93UVpaTWZCS2d2VDh6YXBXZTh5Zk5LZ3d1UFM?oc=5",
-      "summary": "The Atlantic Council’s greatest hits of 2026 &nbsp;&nbsp; Atlantic Council",
-      "source": "Atlantic Council",
-      "date": "2026-12-24",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
     },
@@ -114,30 +194,10 @@
     },
     {
       "category": "global",
-      "title": "Global temperatures hit record highs as El Niño strengthens: Report - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHVuUE9RZU1kdkZVNEkyZUlyWWgzVTlZQUtzU2JEeGN5Q2h6QlJQMGtNWW9kRDNEMWJ0NlZ3RWdMbEt1LUx4RURWY0ttNFM1dEp6dEhXZjVqTWZYWk5lX3FoTjNNZ0Z0cDVIWWJCdjFrRVRYN1VfaU9iQnJtdHI5VDE1YUlfNEtZaU9TMGxuM1V6Z2xiZ3VNN3o5eTE4bndBYTJhQ2h3bDNqZmhW0gGyAUFVX3lxTE1mTXFqUFpnb0Y0dENvdEhIMUJQczR1eC1vYWFWUmRFOWllQVpVQTlwR1lJbEdWZ3JkdXoyQWhvUTRCZ0FNaG04bHJDTVpLemRXemowdjl5M0k4REVOZDRyeG8zNkx5WElhSFlWN0xOcTVpMHFvODV1eVB6Y3RMelg1WnhxTF9Ndzl4WS1ZbVBZb0N2SlZ0eG5YZnhPd25iOThza05td19pXzdOeWhKanZhZmc?oc=5",
-      "summary": "Global temperatures hit record highs as El Niño strengthens: Report &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY1dIRDR2RTBOVG5BbDRBS3dqSkR1QTJLeDVmQkZvNEFkc1BMNmFaZUZ0NU5QcVVvOVViUDd2bnRaTUlBbzdoTV8zdWp3a05CbnpmeFNub0hVY0ROYnlWdWZtUVhWeFFUS2UtLVQ0R09neUlZWEJzSm5xM1Z6Zi1DLTJNNkRyeTI2SkJjZ2F5TWNxa1RMNExrTUZmUUdfWHdkR3ZjWkhCak5JQlVsNjc2TEpMYmtFelRtOFRQSNIBwgFBVV95cUxQNDA3SXcxVXh5QnVLeGxRd3NYOXJmT2xqNXQ5bmJ0Uzc5TXNjTnYyOEtPQjVsRzlIeDZNcXQ5cGNlbDV0X2pVbWlHQTRIQXpEUW1fSi02cy1aRmdNRm9OcHduUkdmYVNjbkdFeTZFZ195QVl6TVdCT01BZlFoUXBKU1M4bnF3NXo4ZFdOcF9wM0NmNi1tWlkxUW9iTU9DRzc4UVc3U01oYUh5ZGNVN1JmR0ZpdnR0UXpGOFRZYU9sQWk5dw?oc=5",
-      "summary": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth &nbsp;&nbsp; Firstpost",
-      "source": "Firstpost",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Carney faces climate backlash as he tries to protect Canada's economy - Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGtjbmluZXR3d1dQTXdhQ0pRVzl3M2NUX0tFQ25xekdfbXpTVlNzSUMwdjZjMkxUYXdqalB2cXhuWHRuUTdXbWdzeFNSdmMxbTdpdjlkcXFKS2Vrc0xqMlBab3VUZ25uZFVxVG9tYjl5MUZJcEZncnhGTHo5R1hZc2pvcGI4X2tVU0dVVGFXUWlReUpjZFNLSFNZTlk3Q1ozeEVUUVZLcDJTU1JUNkpRU1U4OA?oc=5",
-      "summary": "Carney faces climate backlash as he tries to protect Canada's economy &nbsp;&nbsp; Awani International",
-      "source": "Awani International",
+      "title": "China puts weather and greenhouse gas monitoring satellite into service - TV BRICS",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXYyMThCamZDNTNqeVJZeTFVU1p1WXJOd0xQU3AxS3BJa3RnaUFJT0tsa0FwcUMyNlFud0htTTh0MW1QS0VLWWRBdlJEMnFsU0lxa1dzS0U1cE5nUU1HblpTbjdxdGVfa1RIbmxqbkd0VXFXSUpvMFZrejlTNWpiYkZwR0RJNVNpc1Bvb25tLUhuUWZBY29aODN6TUVaLWo3akE?oc=5",
+      "summary": "China puts weather and greenhouse gas monitoring satellite into service &nbsp;&nbsp; TV BRICS",
+      "source": "TV BRICS",
       "date": "2026-12-24",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
@@ -153,63 +213,23 @@
       "verification": "待打开原文核实"
     },
     {
-      "category": "global",
-      "title": "India, France elevate ties to ‘Special Global Strategic Partnership’; sign key pacts on defence, critical minerals and innovation | DD News - DD News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWxPX0JURDUtZ3hDUFZqRnJRNEVnbEphY2E5WW9GSTBDbHRYQzdVUlVhTWZrVmZwYXRvVFp2WkRyNzNERW40ekMwc2FZODhGaWNIN2xpcUZ3Y0VGLWJwZXpZTkVwa1lrNlUtT2s4NlZQOWRldE9mM0VIQkZYNV9FYnlFdXAtbzlHN241eXR3WmZFZW1ZRWsxQmdxamF6NU44cG9pWElDSGEzSmZlckY3SFphdlJqT1pYMmt2dXdUZWNGYnNUVC03QnFJNkVjYlpUUjBCMmJuaDdXcGdIRWFfMXFIbWk?oc=5",
-      "summary": "India, France elevate ties to ‘Special Global Strategic Partnership’; sign key pacts on defence, critical minerals and innovation | DD News &nbsp;&nbsp; DD News",
-      "source": "DD News",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
+      "category": "visa",
+      "title": "Adjustment of Status Filing Charts from the Visa Bulletin - USCIS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2lmX1dBVG9UN3hJalRzczJfRW80Ri00eWtLdDdON2dSbjNkZ2xBQmt0UG5hSlBoRnkzZ1huY2ZNY1h2V0d0MVFWSHVULUxPRDFpNldGQ2JEX0V5NVRsNm5jc2g4aThVWDFpTmo5WjBOQkhjbXRrdnExQUpYY29uWGFrN3ZyaWFjN0Jib0VwZnBMRjFWNHhINmFZcEwyQUlhcnBtU3pleTRzOVhUX0thNGZyNWwteDVQWnd3eUY5bnkyWi1iTGhnQWhSMHY0WWZDbGlOLVFHWXVaVWE4al9CR3lxTmszXzM1UVhMSUZwcEw?oc=5",
+      "summary": "Adjustment of Status Filing Charts from the Visa Bulletin &nbsp;&nbsp; USCIS (.gov)",
+      "source": "USCIS (.gov)",
+      "date": "2026-12-23",
+      "source_level": "机构来源",
       "verification": "待打开原文核实"
     },
     {
-      "category": "global",
-      "title": "HCSS Annual Report | Laura Birkman: From Climate Resilience to Strategic Security - The Hague Centre for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazdZc09XZUxmdjFaQWpFMEFIb3BYMWptRWdfcGJreU9VOURwQnZLRjJ4Vmp3ODYtT0tBbnUxcmFzUEhYUWF5REZNYlotT3BUNFBJUnZHNVdpOEdtTDYzeDIteFpmRFhQQ1phVF9LdjhrRGs0N1pQSGhYLWtWbi1STzl5WFhGMDhWWTVtUmZITVMwVkw1Vm51XzdVMjgxczZuVnc?oc=5",
-      "summary": "HCSS Annual Report | Laura Birkman: From Climate Resilience to Strategic Security &nbsp;&nbsp; The Hague Centre for Strategic Studies",
-      "source": "The Hague Centre for Strategic Studies",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Charlebois: 2026–The year cybersecurity became food security - Castanet",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXZGUGtjTGt1R2QxTkc0Y3BKODFTZTB2LU40VTcwZXNyNmxIWC1Ldjl4MzNMcXpKeGh0eVlEcG1HeTVaTEdnejZsQnlLNnFoRVNUODFaY3lhLTNTZWphcDZjS1FLenFERnF2Ymt1WlhFM0FJOEwwdFY3NFptZk5zei13RDlJN3Flc2VxbXJONFB0Rjd0VDBXNzlmUEVYSVFSZWdUYms2Q3JpRFpCWGc?oc=5",
-      "summary": "Charlebois: 2026–The year cybersecurity became food security &nbsp;&nbsp; Castanet",
-      "source": "Castanet",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "2026 Yearender: Harvesting a boom in agriculture - Economy - Al-Ahram Weekly - Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NaEF2cnVDRFNNYnZLSHRjNk1pZ0hvZFhrbFNHMnl0Xzk3WDRHbjJXTTFoR0lmcTZXb1l4SE1HN3ZfR3N1UW9MeVNWMGs4Z05BUE16OXZ0U2k?oc=5",
-      "summary": "2026 Yearender: Harvesting a boom in agriculture - Economy - Al-Ahram Weekly &nbsp;&nbsp; Ahram Online",
-      "source": "Ahram Online",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Minister: Agriculture sector records highest growth rate in Q2 - وكالة الانباء الاردنية",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFJUUGh0c2xXWHNFYXVGSkZEWDdhelI4eXBJWWlfZTlqZEwyejBmbWJ5OWlhWlY1UmotVi1KSFNGRUlCdkFWZnlkQW5RLTAxSnhOWVZmSDZ2WnhuREV6UTVBWWE5R1lWVkVERGFWM0Y1VWxMejJLbm9hZFcxM1VWemV3QUp1MEdvWTBUSHhNRDY1OVNvLXNBOTdwcVc1MU9sZV92NkdteEJlNS1WXy1RTw?oc=5",
-      "summary": "Minister: Agriculture sector records highest growth rate in Q2 &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "source": "وكالة الانباء الاردنية",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "global",
-      "title": "Maldives President's Dhaka visit: New horizon in trade, manpower, geopolitics - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUJiQ2FTRXlXbmxuX3M5QkRHMmthR0xhVUp5R250Z25UNWxnUjNBT1B2S1FrRmpUOEYzSUYyNzZvblU1RE9ULS1YUlJGR0xGNXJVLVhsTTFQempnR1d2ZXUydldyOW9uN3dyZ0ZhTXpmS0J6clhVODBzMDMxZjdfeTN2YXg3NXFuNXFVTm1QUTQ1T3JLRndwVjBhZlQzTk9EU3FzcGlhb284NllkZGVGcndPcw?oc=5",
-      "summary": "Maldives President's Dhaka visit: New horizon in trade, manpower, geopolitics &nbsp;&nbsp; The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-24",
-      "source_level": "媒体/聚合线索，需核实",
+      "category": "visa",
+      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: January 2027 - USCIS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQYWpsd2pWVFpWYU5LcGFfT0VGd1A2MnBFQTNGMnQ3RkFFWVdBeGN2MDc5VVJHVHN3Ujd0MER1U3l2aUFWUnJjeUJXdFphTEkxTlRWZVMyRzJJWU9nRUZtWVZ4SUQ3TzhKd2htalVxaktFMzd0bWpseFR0S0pqSHNMRWw5TlhiUmJHWHlleVpmNEVNNGlDYzhqbnNxakhQR1l5TE9RaXkyYTFhaHd3S1dURExrNTluejgzNkJFRlRsVDE2bERsSE5zd3lLX2NPQkg5ZTBENU41TEp4WVZxV1pOaUxyMzQtMFNqSGx4Tk1lcWZNNXlYYUYxaUptRHBlakxoYkVOSmVEaFFMYXVlWkR2Tk1QcUkxSi0tLW10VWJuRDFJU28?oc=5",
+      "summary": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: January 2027 &nbsp;&nbsp; USCIS (.gov)",
+      "source": "USCIS (.gov)",
+      "date": "2026-12-23",
+      "source_level": "机构来源",
       "verification": "待打开原文核实"
     },
     {
@@ -234,32 +254,12 @@
     },
     {
       "category": "plant",
-      "title": "OSU shares pest management strategies at Latino Farmers Day - OSU Extension Service",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZk42QWdVd0VzakQzczUzTVNsejc5eWthS1lLRF9YWFZQSmRqN1dlcUUwZFVGTFZ2eGZnRUJZNnZielFLRVBzNGRfczdJM2tLZzhyQTdjdVVoZjRLVHB5czNuM1Z3NzJXcll2em1VWHljQ1JyUHRFRUEzWU9BVDlOeWNwZ3JwVW5qSHVIcExiMlFoRHNSNUdsei12Nmlodw?oc=5",
-      "summary": "OSU shares pest management strategies at Latino Farmers Day &nbsp;&nbsp; OSU Extension Service",
-      "source": "OSU Extension Service",
-      "date": "2026-12-22",
-      "source_level": "机构来源",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "plant",
       "title": "Christmas tree farmers go to UC Cooperative Extension scientist for crucial advice - UC Agriculture and Natural Resources",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IVUFyXzZpZV8wSWs4UE10dUk3NlVGZTdUT0dZdFE4YVBTMEJfaWJ5TkhhZ0Z3QklnVUtDb2FkMUVEMmN1cEhBcm5ydHVpOWtmVkdxbU04VFFFMV9xX0p2aHFTR1FsUzdq?oc=5",
       "summary": "Christmas tree farmers go to UC Cooperative Extension scientist for crucial advice &nbsp;&nbsp; UC Agriculture and Natural Resources",
       "source": "UC Agriculture and Natural Resources",
       "date": "2026-12-22",
       "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "plant",
-      "title": "OSU Plant Clinic earns national accreditation - OSU Extension Service",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUd4Y1lzTFlDWldYS3FfRG1BLU9fS2VvektFTDItYkJoOEdYbS0tZVpvYUpFVThoMWd0aEV0a3V2UlAyQXRaNkUtdW1BWEluSndFdDd6MlpMRms0X3ZNN0xLMGJpQ1RwUDM5Ym1VN3M4QVZWV09sSndZclBsNE55ZGxwYjBTZ19SdVFrQg?oc=5",
-      "summary": "OSU Plant Clinic earns national accreditation &nbsp;&nbsp; OSU Extension Service",
-      "source": "OSU Extension Service",
-      "date": "2026-12-22",
-      "source_level": "机构来源",
       "verification": "待打开原文核实"
     },
     {
@@ -284,9 +284,9 @@
     },
     {
       "category": "visa",
-      "title": "Immigration and citizenship Website - Immigration and citizenship Website",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXhaWlNmQVk4YWpBRmZFYWpZck1TWjhwaTZZc21vcFhRRUx5S2M0eFFZSndtanhKaDNKWjJ4VlZjZklNaVhDQzM4UW51blY0ZW9oTU95SWg2MWhKdnBQQ09DMF93Mi14dHhseVAxTmZqMDZ5M1A2Qk1la2Y0dTU0UUVscU94UXBJcnpZ?oc=5",
-      "summary": "Immigration and citizenship Website &nbsp;&nbsp; Immigration and citizenship Website",
+      "title": "Points calculator - Immigration and citizenship Website",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHFKX0FZQUxMeDUxNW9FbDM0WU1xQmpTNTBOTVRsQ2kwU3V5QnR3UDZPOEx5eWhvd1NXdFRkRzhFMXZpY2pNc1dxM2VYaUsyUnJ1YVRjeEFKZHM1UWw3V2IyY1JGeVYtQUlldTVWcFdlMnBkb3lKdlBkeDdsT29xNVpwekdDV3ppUmlNWjJQVThZVHdXYlR2NlV3?oc=5",
+      "summary": "Points calculator &nbsp;&nbsp; Immigration and citizenship Website",
       "source": "Immigration and citizenship Website",
       "date": "2026-12-18",
       "source_level": "媒体/聚合线索，需核实",
@@ -294,9 +294,9 @@
     },
     {
       "category": "visa",
-      "title": "Points calculator - Immigration and citizenship Website",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHFKX0FZQUxMeDUxNW9FbDM0WU1xQmpTNTBOTVRsQ2kwU3V5QnR3UDZPOEx5eWhvd1NXdFRkRzhFMXZpY2pNc1dxM2VYaUsyUnJ1YVRjeEFKZHM1UWw3V2IyY1JGeVYtQUlldTVWcFdlMnBkb3lKdlBkeDdsT29xNVpwekdDV3ppUmlNWjJQVThZVHdXYlR2NlV3?oc=5",
-      "summary": "Points calculator &nbsp;&nbsp; Immigration and citizenship Website",
+      "title": "Immigration and citizenship Website - Immigration and citizenship Website",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXhaWlNmQVk4YWpBRmZFYWpZck1TWjhwaTZZc21vcFhRRUx5S2M0eFFZSndtanhKaDNKWjJ4VlZjZklNaVhDQzM4UW51blY0ZW9oTU95SWg2MWhKdnBQQ09DMF93Mi14dHhseVAxTmZqMDZ5M1A2Qk1la2Y0dTU0UUVscU94UXBJcnpZ?oc=5",
+      "summary": "Immigration and citizenship Website &nbsp;&nbsp; Immigration and citizenship Website",
       "source": "Immigration and citizenship Website",
       "date": "2026-12-18",
       "source_level": "媒体/聚合线索，需核实",
@@ -404,16 +404,6 @@
     },
     {
       "category": "visa",
-      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 - USCIS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQekNJd1lWcDV5VTRsY0xqcVNMNjJFRVpHUk9QbjYtdmtoTEM0bWwyUXFHS1liTFFlVzhON2pBTjhOVk9USnFTTmE0akJRczBtaVpfenpWTDlMOURYUnRwOHJXZTc2M09nZVdwRVhMY0VCSFF4NXljbHN1N0tNTy1OazZUYmJkOWh3QUNSMlp2RndDTF9MSjhxaVBrWnduSTJjTmxXemlxSGw2bFhTcmJ2QkdWUkhaVm9EdWtVOWVIR1hBMzRNb3V4Y2NLc2kwTFNxWXZyVGNHSUxwV0VfOHdEMVFtckRZRGRYajdnV0FIdE9LMlVKZmNiZVVqNkhZWXR1QVRXYU91REI1c1N4WUN2NXFGUnFWbzJiaEY1MUVzcnd0Znc?oc=5",
-      "summary": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 &nbsp;&nbsp; USCIS (.gov)",
-      "source": "USCIS (.gov)",
-      "date": "2026-11-27",
-      "source_level": "机构来源",
-      "verification": "待打开原文核实"
-    },
-    {
-      "category": "visa",
       "title": "Previous rounds - Immigration and citizenship Website",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDJkYUpnNFBGdVJwMG0xaUNyZm5aaENxZXJ4cnFXY0dsTjQ0ZXhQS2NnV21kQTZ5RFlib3g3SVRqcVV1aGlmdHF3d19KM2s3TkRIOXQzNVdpVWFwMGZLejFibzQ4WG84RUVUWkk2bF9vZWhGdmFrbFQ2M3B3SjhhXy1Gc3AxTUVkelc4bHQzMkloUWFkVTQ4NQ?oc=5",
       "summary": "Previous rounds &nbsp;&nbsp; Immigration and citizenship Website",
@@ -437,6 +427,16 @@
       "title": "Regional Sponsored Migration Scheme visa (subclass 187) Temporary Residence Transition stream - Immigration and citizenship Website",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMzk1TlFjcVZweHBlbU1waFpVSzQ3Z05IV3oyLWV3TFZkak9RUXNmNTNZRXJHMURIMzJQSERibjlvSFlFLV8xMERmQkJRQldfbUhsQklCeGNiM0dFd0NFaHNiZWxTRlRXa1lMUHluYkIzaURpblpvMjdjSENWT1NxZ1J5bF9KaTYwS1UwQXROZVFCMVBNRDAtX3BxaVc2azRzZTRHeTJPY25SdEk0Vld5YzEwNXdGeE1GV0FtTy1xQWRfLWF1cXh0cFZna05zWllZUEhaYXJPN3AtQQ?oc=5",
       "summary": "Regional Sponsored Migration Scheme visa (subclass 187) Temporary Residence Transition stream &nbsp;&nbsp; Immigration and citizenship Website",
+      "source": "Immigration and citizenship Website",
+      "date": "2026-11-18",
+      "source_level": "媒体/聚合线索，需核实",
+      "verification": "待打开原文核实"
+    },
+    {
+      "category": "visa",
+      "title": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494) Employer Sponsored stream - Immigration and citizenship Website",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1ZVY3NBRGpTVlF6QXRPcFA1QUdqX0MyMXhYNmZNLVVKckRGSDZfZnI4YmwwQ00xWi1jaHVLVWVnZDZhemUzd2VOekVETUVEc3F0WDljaXN5NVN0MVFtU3pPeEhMVFRuaXFkZU82OEt5VWhDM25qU1JGMGdnRTZ6T3NIZjcybmJqSzBqdHd2SjVqLW51T0lyR01STlNCdzFsODJQTFQzQmktUk5yVER1RnpucFFJTllsOUpxMGg0RGxlRzBOV21HQllGOA?oc=5",
+      "summary": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494) Employer Sponsored stream &nbsp;&nbsp; Immigration and citizenship Website",
       "source": "Immigration and citizenship Website",
       "date": "2026-11-18",
       "source_level": "媒体/聚合线索，需核实",
@@ -481,22 +481,12 @@
       "date": "2026-11-16",
       "source_level": "媒体/聚合线索，需核实",
       "verification": "待打开原文核实"
-    },
-    {
-      "category": "visa",
-      "title": "Designated Area Migration Agreements (DAMA) - Immigration and citizenship Website",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa3pfdDZGeHJLdU5xUVYxUFQzZGlxVkxlOTlIMTZSbmRjVU4xcjB5UlV3bVVtbk5UNUttWnR3NjV3TEM1RWc4N3dEY1RJRTNVcTFBQ1luR09wcjJvS2NlaVJ1U2tZZlhwLUJjV19PMmVhc1RHT3V1ZFFlVUtVT0NFNUtEMnAtZ2JuX3RyRXVabEd3SGR2ZklDSmtJZlNBTGs4U3ZKYnkyd1VTMEY4T2Z1UjhKdGJYX1FILWFsM3ZOa2JJR0FyNEw1T0lITkd6dDE3SklRNzJSR1dJclFITHlFV0FXR2tkZEh1TEQ0VE5FOXU?oc=5",
-      "summary": "Designated Area Migration Agreements (DAMA) &nbsp;&nbsp; Immigration and citizenship Website",
-      "source": "Immigration and citizenship Website",
-      "date": "2026-11-10",
-      "source_level": "媒体/聚合线索，需核实",
-      "verification": "待打开原文核实"
     }
   ],
   "counts": {
     "global": 20,
-    "plant": 11,
-    "visa": 15,
+    "plant": 9,
+    "visa": 16,
     "jobs": 3
   },
   "note": "自动发现的公开 RSS 线索，不等同于事实核验。签证以政府官网政策页面为准；岗位必须打开雇主招聘官网确认是否仍在招聘、地点、签证担保及截止日期。没有日期的结果会被过滤。"
